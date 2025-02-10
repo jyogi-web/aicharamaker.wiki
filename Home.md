@@ -5,7 +5,7 @@ Welcome to the geek2024_vol.22_1 wiki!
 ```
 flutter --version
 Flutter 3.27.3
-Tools • Dart 3.6.1 • DevTools 2.40.2 
+Tools • Dart 3.6.2 • DevTools 2.40.2 
 firebase --version
 13.29.0
 flutterfire --version
